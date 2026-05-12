@@ -1,0 +1,24 @@
+# Context
+
+- Task: Publish work-log harness as a public GitHub repository.
+- Created: 2026-05-12
+- Request: The user wants the work-log-harness split out from the personal claude-sync repository into a public GitHub repo so teammates can install it easily.
+- Evidence:
+  - Source harness exists in the personal claude-sync checkout.
+  - The public package should expose only the portable work-log script, skills, install docs, and AGENTS snippet.
+- Constraints:
+  - Do not include personal secrets, launchd jobs, 1Password configuration, or machine-specific absolute paths.
+  - Keep installation simple for teammates.
+  - Preserve Codex and Claude skill surfaces.
+- Decisions:
+  - Use a standalone public repo named agent-work-log-harness.
+  - Install via symlinks into ~/.local/bin, ~/.codex/skills, and ~/.claude/skills.
+  - Make project-layout placeholders optional through --project-layout.
+- Related files:
+  - bin/ensure-work-log-task.sh
+  - install.sh
+  - uninstall.sh
+  - codex/skills/work-log-harness/SKILL.md
+  - claude/skills/work-log-harness/SKILL.md
+  - snippets/AGENTS.work-log.md
+  - README.md
