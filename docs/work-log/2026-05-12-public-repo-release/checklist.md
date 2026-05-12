@@ -14,6 +14,8 @@
   - `./tests/smoke.sh` passed
   - refined grep secret/path scan passed
   - `shellcheck` unavailable locally; skipped
-- [ ] Public GitHub repo created
-- [ ] main pushed
+- [x] Public GitHub repo created
+  - https://github.com/whatamelon/agent-work-log-harness
+- [x] main pushed
+  - origin/main tracks public GitHub repo
 - [ ] Final outcome summarized
